@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A one-page lesson lab demonstrating mobile-first layouts, fluid grids, and responsive media.">
+  <meta name="theme-color" content="#f5f4ec">
+  <title>Reflow Lab — One lesson. Any window.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to lesson</a>
+  <header class="site-head" id="top">
+    <div class="shell head-row">
+      <a class="brand" href="index.html">
+        <img src="assets/mark.svg" width="38" height="38" alt="">
+        <span>Reflow<span class="brand-light">Lab</span></span>
+      </a>
+      <nav aria-label="Main navigation" class="site-nav">
+        <a href="#lecture">Lecture</a>
+        <a href="#principles">Study notes</a>
+        <a class="nav-cta" href="#practice">Try it <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-tag"><span aria-hidden="true"></span> Front-end foundations / 01</p>
+        <h1 id="hero-title">One lesson.<br><em>Any window.</em></h1>
+        <p class="hero-deck">The same lesson on a phone, a tablet, or a wide screen. See how the layout makes room for text, video, and images as the window changes.</p>
+        <div class="hero-actions">
+          <a class="pill primary" href="#lecture">Watch the demo <span aria-hidden="true">↓</span></a>
+          <a class="quiet-link" href="#transcript">Read the transcript</a>
+        </div>
+      </div>
+      <!-- Art direction chooses the composition; width candidates let the browser choose its resolution. -->
+      <picture class="hero-media">
+        <source media="(width &lt; 34rem)" type="image/webp" width="800" height="650"
+          srcset="assets/lesson-compact-400.webp 400w, assets/lesson-compact-800.webp 800w"
+          sizes="calc(100vw - 2rem)">
+        <img src="assets/lesson-wide-640.webp" width="1280" height="1024" fetchpriority="high"
+          srcset="assets/lesson-wide-640.webp 640w, assets/lesson-wide-960.webp 960w, assets/lesson-wide-1280.webp 1280w"
+          sizes="(min-width: 78rem) 37rem, (min-width: 56rem) calc(50vw - 2rem), calc(100vw - 2rem)"
+          alt="Illustration of a lesson interface with a video panel and supporting notes arranged for the available width.">
+      </picture>
+    </section>
+
+    <div class="lesson-bar">
+      <span class="lesson-index"><b>01</b> Responsive web design</span>
+      <span>One layout. Two media treatments.</span>
+    </div>
+
+    <div class="lesson-grid">
+      <!-- The lecture and transcript precede the outline in both DOM and visual order. -->
+      <article class="lesson-main" id="lecture" tabindex="-1" aria-labelledby="lecture-title">
+        <p class="eyebrow ink-tag">The lecture</p>
+        <h2 id="lecture-title">Make room for the lesson.</h2>
+        <p class="reading-width intro">Watch a two-column lesson reflow into one column while the player keeps its shape.</p>
+        <figure class="video-figure">
+          <video width="960" height="540" controls playsinline preload="none"
+            poster="assets/lecture-poster.webp" aria-label="The lesson reflows, a silent visual demonstration" aria-describedby="video-caption">
+            <source src="assets/lecture.webm" type="video/webm">
+            <source src="assets/lecture.mp4" type="video/mp4">
+            Your browser does not support the video player. The transcript below covers the full demo.
+          </video>
+          <figcaption id="video-caption"><span class="caption-key">00:15</span> Silent visual demo <span aria-hidden="true">·</span> <a href="#transcript">Read the text alternative</a></figcaption>
+        </figure>
+        <section class="transcript" id="transcript" tabindex="-1" aria-labelledby="transcript-title">
+          <p class="eyebrow ink-tag">Text alternative</p>
+          <h3 id="transcript-title">Lecture transcript</h3>
+          <dl class="transcript-steps">
+            <div><dt>00:00</dt><dd><strong>Start wide.</strong> A wide lesson window shows a large video panel on the left and a narrower notes column on the right.</dd></div>
+            <div><dt>00:05</dt><dd><strong>Reflow, don’t squeeze.</strong> In the narrow window, the notes move below the video. The video still comes first.</dd></div>
+            <div><dt>00:10</dt><dd><strong>Preserve the picture.</strong> The video fills the narrower track and retains its 16:9 shape, so none of the picture is cropped.</dd></div>
+          </dl>
+        </section>
+      </article>
+      <aside class="outline" aria-labelledby="outline-title">
+        <p class="eyebrow ink-tag">Lesson map</p>
+        <h2 id="outline-title">At a glance</h2>
+        <ol class="lesson-steps">
+          <li><a href="#lecture">Watch the lecture <span aria-hidden="true">↗</span></a></li>
+          <li><a href="#transcript">Read the transcript <span aria-hidden="true">↗</span></a></li>
+          <li><a href="#principles">Inspect the CSS <span aria-hidden="true">↗</span></a></li>
+          <li><a href="#practice">Try a resize <span aria-hidden="true">↗</span></a></li>
+        </ol>
+        <div class="outline-note">
+          <span class="signal" aria-hidden="true">↘</span>
+          <p><strong>Low bandwidth?</strong><br>The transcript is ready without starting the video.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="principles" id="principles" tabindex="-1" aria-labelledby="principles-title">
+      <p class="eyebrow ink-tag">Under the hood</p>
+      <h2 id="principles-title">Three decisions you can inspect.</h2>
+      <div class="principle-grid">
+        <article class="principle"><span class="label-block a" aria-hidden="true">01</span><h3>Use the viewport</h3>
+          <p>The layout starts in one column. At 56rem, there is room for the lecture and its lesson map side by side. The page does not restrict browser zoom.</p>
+          <details><summary>Show the viewport tag</summary><pre><code>&lt;meta name="viewport"
+  content="width=device-width, initial-scale=1"&gt;</code></pre></details>
+        </article>
+        <article class="principle"><span class="label-block b" aria-hidden="true">02</span><h3>Share the space</h3>
+          <p>The fluid grid shares available width between the lecture and the notes. The video keeps its proportions; the text stays at a comfortable line length.</p>
+          <details><summary>Show the grid CSS</summary><pre><code>.lesson-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 56rem) {
+  .lesson-grid {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+}</code></pre></details>
+        </article>
+        <article class="principle"><span class="label-block c" aria-hidden="true">03</span><h3>Size the media</h3>
+          <p>The hero illustration has a phone composition and a wider one. Each has more than one file size, so the browser can choose a candidate for the displayed slot.</p>
+          <details><summary>Show the image CSS</summary><pre><code>.hero-media img {
+  inline-size: 100%;
+  max-inline-size: 100%;
+  block-size: auto;
+}</code></pre></details>
+        </article>
+      </div>
+    </section>
+
+    <section class="practice" id="practice" tabindex="-1" aria-labelledby="practice-title">
+      <div>
+        <p class="eyebrow">Try it yourself</p>
+        <h2 id="practice-title">Change the width, not the lesson.</h2>
+      </div>
+      <div>
+        <p>Narrow your browser window, then return to the lecture. The lesson map moves below the transcript; the video stays in proportion. Reload at the narrow width to see the compact hero illustration.</p>
+        <a class="quiet-link" href="#lecture">Back to the lecture <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span><strong>Reflow Lab</strong> <span aria-hidden="true">/</span> A responsive layout demo</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

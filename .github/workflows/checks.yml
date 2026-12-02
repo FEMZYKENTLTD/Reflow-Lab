@@ -1,0 +1,23 @@
+name: Lesson checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Review relative paths and lesson structure
+        run: python tests/check_site.py
+      - name: Install test-only dependencies
+        run: |
+          python -m pip install -r tests/requirements.txt
+          python -m playwright install --with-deps chromium --only-shell
+      - name: Exercise the lesson in Chromium
+        run: python tests/check_browser.py

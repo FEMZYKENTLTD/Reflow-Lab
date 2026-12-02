@@ -1,0 +1,186 @@
+{
+  "chromium": {
+    "version": "159.0.8154.6",
+    "viewports": [
+      {
+        "width_css_px": 320,
+        "dpr": 1,
+        "columns": 1,
+        "player_width_css_px": 286,
+        "image": "lesson-compact-400.webp",
+        "image_bytes": 8010
+      },
+      {
+        "width_css_px": 390,
+        "dpr": 2,
+        "columns": 1,
+        "player_width_css_px": 356,
+        "image": "lesson-compact-800.webp",
+        "image_bytes": 19650
+      },
+      {
+        "width_css_px": 768,
+        "dpr": 1,
+        "columns": 1,
+        "player_width_css_px": 734,
+        "image": "lesson-wide-960.webp",
+        "image_bytes": 25390
+      },
+      {
+        "width_css_px": 895,
+        "dpr": 1,
+        "columns": 1,
+        "player_width_css_px": 861,
+        "image": "lesson-wide-960.webp",
+        "image_bytes": 25390
+      },
+      {
+        "width_css_px": 896,
+        "dpr": 1,
+        "columns": 2,
+        "player_width_css_px": 536.7,
+        "image": "lesson-wide-640.webp",
+        "image_bytes": 15238
+      },
+      {
+        "width_css_px": 1024,
+        "dpr": 1,
+        "columns": 2,
+        "player_width_css_px": 622,
+        "image": "lesson-wide-640.webp",
+        "image_bytes": 15238
+      },
+      {
+        "width_css_px": 1440,
+        "dpr": 1,
+        "columns": 2,
+        "player_width_css_px": 771.3,
+        "image": "lesson-wide-640.webp",
+        "image_bytes": 15238
+      }
+    ],
+    "media": "No clip request on initial load; the 15-second 960×540 clip played and paused at 390 and 1440 CSS px.",
+    "axe": {
+      "passes": 23,
+      "violations": [],
+      "manual": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".pill > span[aria-hidden=\"true\"]"
+            ],
+            [
+              ".quiet-link[href$=\"#lecture\"] > span[aria-hidden=\"true\"]"
+            ],
+            [
+              "a[href$=\"#top\"] > span[aria-hidden=\"true\"]"
+            ]
+          ]
+        },
+        {
+          "id": "video-caption",
+          "targets": [
+            [
+              "video"
+            ]
+          ]
+        }
+      ]
+    },
+    "keyboard": "Skip link, transcript jump, and native disclosure passed.",
+    "offline": "Navigated to the transcript from the local file with JavaScript and network access disabled."
+  },
+  "firefox": {
+    "version": "159.0",
+    "viewports": [
+      {
+        "width_css_px": 320,
+        "dpr": 1,
+        "columns": 1,
+        "player_width_css_px": 286,
+        "image": "lesson-compact-400.webp",
+        "image_bytes": 8010
+      },
+      {
+        "width_css_px": 390,
+        "dpr": 2,
+        "columns": 1,
+        "player_width_css_px": 356,
+        "image": "lesson-compact-800.webp",
+        "image_bytes": 19650
+      },
+      {
+        "width_css_px": 768,
+        "dpr": 1,
+        "columns": 1,
+        "player_width_css_px": 734,
+        "image": "lesson-wide-960.webp",
+        "image_bytes": 25390
+      },
+      {
+        "width_css_px": 895,
+        "dpr": 1,
+        "columns": 1,
+        "player_width_css_px": 861,
+        "image": "lesson-wide-960.webp",
+        "image_bytes": 25390
+      },
+      {
+        "width_css_px": 896,
+        "dpr": 1,
+        "columns": 2,
+        "player_width_css_px": 536.7,
+        "image": "lesson-wide-640.webp",
+        "image_bytes": 15238
+      },
+      {
+        "width_css_px": 1024,
+        "dpr": 1,
+        "columns": 2,
+        "player_width_css_px": 622,
+        "image": "lesson-wide-640.webp",
+        "image_bytes": 15238
+      },
+      {
+        "width_css_px": 1440,
+        "dpr": 1,
+        "columns": 2,
+        "player_width_css_px": 771.3,
+        "image": "lesson-wide-640.webp",
+        "image_bytes": 15238
+      }
+    ],
+    "media": "No clip request on initial load; the 15-second 960×540 clip played and paused at 390 and 1440 CSS px.",
+    "axe": {
+      "passes": 23,
+      "violations": [],
+      "manual": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".pill > span[aria-hidden=\"true\"]"
+            ],
+            [
+              ".quiet-link[href$=\"#lecture\"] > span[aria-hidden=\"true\"]"
+            ],
+            [
+              "a[href$=\"#top\"] > span[aria-hidden=\"true\"]"
+            ]
+          ]
+        },
+        {
+          "id": "video-caption",
+          "targets": [
+            [
+              "video"
+            ]
+          ]
+        }
+      ]
+    },
+    "keyboard": "Skip link, transcript jump, and native disclosure passed.",
+    "offline": "Navigated to the transcript from the local file with JavaScript and network access disabled."
+  }
+}

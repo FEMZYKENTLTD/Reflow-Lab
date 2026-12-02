@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 294" width="1200" height="294" role="img" aria-labelledby="title description">
+  <title id="title">Reflow Lab — One lesson. Any window.</title>
+  <desc id="description">Responsive lesson lab. A lesson diagram adapts from a wide grid to a narrow stack.</desc>
+  <defs>
+    <linearGradient id="ink" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#142827"/><stop offset="1" stop-color="#2f5048"/></linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0v25" fill="none" stroke="#8eaba0" stroke-opacity=".19"/></pattern>
+  </defs>
+  <rect width="1200" height="294" rx="24" fill="url(#ink)"/>
+  <rect x="13" y="13" width="1174" height="268" rx="15" fill="url(#grid)" stroke="#8eaba0" stroke-opacity=".56"/>
+  <g fill="none" stroke="#b0c5b6" opacity=".34"><circle cx="908" cy="143" r="100"/><circle cx="908" cy="143" r="126"/><circle cx="908" cy="143" r="148"/></g>
+  <rect x="59" y="45" width="31" height="31" rx="8" fill="#e6f49d"/>
+  <path d="M66 54h17v3H66zm0 5h12v3H66zm0 5h8v3h-8z" fill="#172d2b"/>
+  <text x="104" y="66" fill="#dcecae" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="2.5">REFLOW LAB / 01</text>
+  <g font-family="Arial, sans-serif" font-weight="bold" font-size="58" letter-spacing="-2.5">
+    <text x="56" y="142" fill="#fbfbec">One lesson.</text>
+    <text x="56" y="205" fill="#e6f49d">Any window.</text>
+  </g>
+  <text x="60" y="245" fill="#dbe6d5" font-family="Arial, sans-serif" font-size="17">Viewport decisions, fluid grids, and responsive media.</text>
+  <g transform="translate(703 71)">
+    <rect x="6" y="7" width="328" height="151" rx="13" fill="#0e211f"/>
+    <rect width="328" height="151" rx="13" fill="#f3f4e6"/><path d="M0 27h328" stroke="#a1b5a3"/>
+    <circle cx="15" cy="14" r="3" fill="#b75a40"/><circle cx="24" cy="14" r="3" fill="#968440"/><circle cx="33" cy="14" r="3" fill="#517353"/>
+    <rect x="13" y="39" width="187" height="90" rx="8" fill="#2c5450"/>
+    <circle cx="106" cy="84" r="18" fill="#e6f49d"/><path d="M101 75v18l14-9z" fill="#172d2b"/>
+    <rect x="213" y="39" width="103" height="90" rx="8" fill="#d8e6cb"/>
+    <path d="M224 56h67m-67 12h55m-55 12h34" stroke="#688c73" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(991 116)">
+    <rect x="5" y="6" width="115" height="131" rx="10" fill="#0e211f"/>
+    <rect width="115" height="131" rx="10" fill="#f3f4e6"/><path d="M0 21h115" stroke="#a1b5a3"/>
+    <rect x="10" y="30" width="95" height="48" rx="6" fill="#2c5450"/>
+    <circle cx="57" cy="54" r="12" fill="#e6f49d"/><path d="M54 48v12l9-6z" fill="#172d2b"/>
+    <rect x="10" y="87" width="95" height="32" rx="6" fill="#d8e6cb"/>
+    <path d="M19 97h62m-62 10h41" stroke="#688c73" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
